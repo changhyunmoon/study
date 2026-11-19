@@ -23,7 +23,8 @@ study
 │       ├─ 디스크 소트는 Temp에서 정렬할까: 외부 병합 정렬로 따라가 보는 런과 병합
 │       ├─ 같은 네 행, 다른 SORT: 실행 계획의 정렬 오퍼레이션 일곱 가지가 하는 일
 │       ├─ 최근 주문 20건 API로 따라가는 SORT 튜닝: 인덱스, Top-N, 키셋 페이지네이션
-│       └─ 커밋 직후 전원이 꺼지면 변경은 살아남을까: 버퍼캐시, Redo, Log Force at Commit
+│       ├─ 커밋 직후 전원이 꺼지면 변경은 살아남을까: 버퍼캐시, Redo, Log Force at Commit
+│       └─ 100만 건 배치는 어디서 느려질까: One SQL, Array Processing, Direct Path, 파티션
 ├─ 05.Infra
 ├─ 06.트러블슈팅
 ├─ 07.자격증
