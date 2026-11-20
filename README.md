@@ -28,7 +28,8 @@ study
 │       ├─ 커밋 직후 전원이 꺼지면 변경은 살아남을까: 버퍼캐시, Redo, Log Force at Commit
 │       ├─ 100만 건 배치는 어디서 느려질까: One SQL, Array Processing, Direct Path, 파티션
 │       ├─ 같은 행인데 UPDATE는 기다리고 SELECT는 기다리지 않는 이유: 오라클 Lock과 동시성 제어
-│       └─ 오라클 아키텍처: SGA, PGA와 백그라운드 프로세스
+│       ├─ 오라클 아키텍처: SGA, PGA와 백그라운드 프로세스
+│       └─ SQL 처리 과정: 하드 파싱, 소프트 파싱, 바인드 변수와 커서
 ├─ 05.Infra
 ├─ 06.트러블슈팅
 ├─ 07.자격증
