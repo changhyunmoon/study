@@ -15,6 +15,8 @@ study
 ├─ 01.자료구조
 ├─ 02.Frontend
 ├─ 03.Backend
+│   └─ Java
+│       └─ try-with-resources와 AutoCloseable · Closeable
 ├─ 04.Database
 │   ├─ 데이터베이스 아키텍처 노트
 │   │   └─ 파티셔닝: 파티션 프루닝과 수평·수직·기능 파티셔닝
