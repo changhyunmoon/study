@@ -54,7 +54,8 @@ study
 ├─ 07.자격증
 │   └─ CKA
 │       ├─ 쿠버네티스 클러스터 구조와 동작 원리
-│       └─ 기출: 삭제된 MariaDB Deployment를 기존 PV로 복구하기
+│       ├─ 기출: 삭제된 MariaDB Deployment를 기존 PV로 복구하기
+│       └─ 기출: NetworkPolicy를 지원하는 CNI 설치하기 (Flannel vs Calico)
 └─ 08.ETC
 ```
 <!-- tree:end -->
