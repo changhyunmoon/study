@@ -10,3 +10,4 @@
 - [Deployment 구성과 업데이트 전략](Deployment%20구성과%20업데이트%20전략/)
 - [Deployment 밖의 주요 오브젝트: 노출 · 설정 · 상태 · 스토리지 · 자가 치유](Deployment%20밖의%20주요%20오브젝트%20-%20노출%20·%20설정%20·%20상태%20·%20스토리지%20·%20자가%20치유/)
 - [쿠버네티스 네트워크: Namespace · CNI · Flannel · Service로 패킷 따라가기](쿠버네티스%20네트워크%20-%20Namespace%20·%20CNI%20·%20Flannel%20·%20Service로%20패킷%20따라가기/)
+- [Service 타입 네 가지: ClusterIP · NodePort · LoadBalancer · ExternalName 실습](Service%20타입%20네%20가지%20-%20ClusterIP%20·%20NodePort%20·%20LoadBalancer%20·%20ExternalName%20실습/)
