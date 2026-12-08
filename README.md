@@ -5,7 +5,7 @@
 ## 목차
 
 <!-- tree:start -->
-> 글 **30**편 · 주제 **9**개 &nbsp;·&nbsp; <sub>대분류를 누르면 펼쳐집니다.</sub>
+> 글 **31**편 · 주제 **9**개 &nbsp;·&nbsp; <sub>대분류를 누르면 펼쳐집니다.</sub>
 
 <details>
 <summary><b>자료구조</b> &nbsp;<sub>주제 3 · 글 7</sub></summary>
@@ -55,14 +55,15 @@
 </details>
 
 <details>
-<summary><b>Infra</b> &nbsp;<sub>주제 1 · 글 5</sub></summary>
+<summary><b>Infra</b> &nbsp;<sub>주제 1 · 글 6</sub></summary>
 
-- **[쿠버네티스](05.Infra/쿠버네티스/)** <sub>5편</sub>
+- **[쿠버네티스](05.Infra/쿠버네티스/)** <sub>6편</sub>
   - [쿠버네티스 오브젝트와 매니페스트 기본 구조](05.Infra/쿠버네티스/쿠버네티스%20오브젝트와%20매니페스트%20기본%20구조/)
   - [Deployment 구성과 업데이트 전략](05.Infra/쿠버네티스/Deployment%20구성과%20업데이트%20전략/)
   - [Deployment 밖의 주요 오브젝트: 노출 · 설정 · 상태 · 스토리지 · 자가 치유](05.Infra/쿠버네티스/Deployment%20밖의%20주요%20오브젝트%20-%20노출%20·%20설정%20·%20상태%20·%20스토리지%20·%20자가%20치유/)
   - [쿠버네티스 네트워크: Namespace · CNI · Flannel · Service로 패킷 따라가기](05.Infra/쿠버네티스/쿠버네티스%20네트워크%20-%20Namespace%20·%20CNI%20·%20Flannel%20·%20Service로%20패킷%20따라가기/)
   - [Service 타입 네 가지: ClusterIP · NodePort · LoadBalancer · ExternalName 실습](05.Infra/쿠버네티스/Service%20타입%20네%20가지%20-%20ClusterIP%20·%20NodePort%20·%20LoadBalancer%20·%20ExternalName%20실습/)
+  - [PV · PVC · StorageClass와 볼륨 프로비저닝 흐름](05.Infra/쿠버네티스/PV%20·%20PVC%20·%20StorageClass와%20볼륨%20프로비저닝%20흐름/)
 
 </details>
 
