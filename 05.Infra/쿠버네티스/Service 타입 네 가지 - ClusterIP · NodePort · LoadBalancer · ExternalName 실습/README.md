@@ -2,11 +2,18 @@
 
 ## Service가 필요한 이유
 
-Pod는 근본적으로 클러스터 내부에서만 접근할 수 있다. Pod IP는 클러스터 네트워크 안에서만 의미가 있는 주소라, 클러스터 밖에서는 그 Pod에 직접 요청할 수 없다. Pod를 밖에서 열어 보려면 `kubectl port-forward`로 포트포워딩을 하거나 Service 오브젝트를 써야 한다. 포트포워딩은 내 PC와 Pod 사이에 임시 터널을 뚫는 테스트 목적의 기능이므로, 실제 서비스에서는 Service 리소스를 다룰 줄 알아야 한다.
+Pod는 근본적으로 클러스터 내부에서만 접근할 수 있다.<br>
+Pod IP는 클러스터 네트워크 안에서만 의미가 있는 주소라, 클러스터 밖에서는 그 Pod에 직접 요청할 수 없다.<br>
+Pod를 밖에서 열어 보려면 `kubectl port-forward`로 포트포워딩을 하거나 Service 오브젝트를 써야 한다.<br>
+포트포워딩은 내 PC와 Pod 사이에 임시 터널을 뚫는 테스트 목적의 기능이므로, 실제 서비스에서는 Service 리소스를 다룰 줄 알아야 한다.
 
-또 하나의 문제는 Pod IP가 고정되지 않는다는 점이다. Pod는 오토스케일링 · 재배포 · 장애 복구 때마다 동적으로 생성 · 삭제 · 재시작되고, 그때마다 IP가 바뀐다. 그래서 Service는 대상 Pod 목록을 IP로 고르지 않고, Pod에 붙은 <b>Label</b>과 이를 고르는 <b>Label Selector</b>로 고른다. 새 Pod가 떠도 라벨만 맞으면 자동으로 대상에 들어간다.
+또 하나의 문제는 Pod IP가 고정되지 않는다는 점이다.<br>
+Pod는 오토스케일링 · 재배포 · 장애 복구 때마다 동적으로 생성 · 삭제 · 재시작되고, 그때마다 IP가 바뀐다.<br>
+그래서 Service는 대상 Pod 목록을 IP로 고르지 않고, Pod에 붙은 <b>Label</b>과 이를 고르는 <b>Label Selector</b>로 고른다.<br>
+새 Pod가 떠도 라벨만 맞으면 자동으로 대상에 들어간다.
 
-정리하면 Service는 라벨로 묶인 Pod들 앞에 <b>변하지 않는 접속 지점</b>을 만들어 주는 리소스다. 하는 일은 크게 두 가지다.
+정리하면 Service는 라벨로 묶인 Pod들 앞에 <b>변하지 않는 접속 지점</b>을 만들어 주는 리소스다.<br>
+하는 일은 크게 두 가지다.
 
 - <b>고유한 이름 부여</b> : 여러 Pod를 대표하는, 클러스터 안에서 쓸 수 있는 고유 도메인(`서비스명.네임스페이스.svc.cluster.local`)을 준다. 이 이름은 클러스터 DNS(CoreDNS)가 API 서버의 Service 정보를 보고 응답한다. Service 오브젝트 자체는 다른 리소스처럼 etcd에 저장된다.
 - <b>로드밸런싱</b> : 여러 Pod로 요청을 나눠 보낸다. IP · 포트 기준으로 연결을 분배하는 <b>L4 로드밸런서</b>로 동작하며, HTTP 경로나 호스트 기준 분배(L7)는 Ingress의 몫이다.
@@ -15,7 +22,9 @@ Pod는 근본적으로 클러스터 내부에서만 접근할 수 있다. Pod IP
 
 ## Service 타입 한눈에 보기
 
-Service는 어디까지 노출하느냐에 따라 네 가지 타입으로 나뉜다. 앞의 세 타입은 안쪽부터 한 겹씩 감싼 구조라서, NodePort는 ClusterIP를, LoadBalancer는 (대개) NodePort를 포함한다. ExternalName만 성격이 완전히 다르다.
+Service는 어디까지 노출하느냐에 따라 네 가지 타입으로 나뉜다.<br>
+앞의 세 타입은 안쪽부터 한 겹씩 감싼 구조라서, NodePort는 ClusterIP를, LoadBalancer는 (대개) NodePort를 포함한다.<br>
+ExternalName만 성격이 완전히 다르다.
 
 | 타입 | 노출 범위 | 하는 일 |
 | --- | --- | --- |
@@ -26,11 +35,19 @@ Service는 어디까지 노출하느냐에 따라 네 가지 타입으로 나뉜
 
 ## 공통 준비 · 웹 Pod 3개 만들기
 
-이제 각 타입을 뜯어보고 직접 적용해 본다. 각 YAML을 표시된 파일 이름으로 같은 폴더에 저장하고, `kubectl`이 실습 클러스터에 연결된 상태에서 그 폴더에서 명령을 실행한다. 명령은 Windows PowerShell과 `default` 네임스페이스 기준이다. 앞의 세 Service(ClusterIP · NodePort · LoadBalancer)는 `app: storefront` 라벨이 붙은 같은 웹 Pod 3개를 가리키며, 원하는 Service만 골라 적용할 수 있다. ExternalName은 웹 Pod 없이 단독으로 실습할 수 있다.
+이제 각 타입을 뜯어보고 직접 적용해 본다.<br>
+각 YAML을 표시된 파일 이름으로 같은 폴더에 저장하고, `kubectl`이 실습 클러스터에 연결된 상태에서 그 폴더에서 명령을 실행한다.<br>
+명령은 Windows PowerShell과 `default` 네임스페이스 기준이다.<br>
+앞의 세 Service(ClusterIP · NodePort · LoadBalancer)는 `app: storefront` 라벨이 붙은 같은 웹 Pod 3개를 가리키며, 원하는 Service만 골라 적용할 수 있다.<br>
+ExternalName은 웹 Pod 없이 단독으로 실습할 수 있다.
 
-그림의 점선은 리소스 사이의 설정 · 관리 관계를, 실선은 실제 연결이나 DNS 메시지의 흐름을 나타낸다. Pod A · B · C는 읽기 쉽게 붙인 예시 이름이다.
+그림의 점선은 리소스 사이의 설정 · 관리 관계를, 실선은 실제 연결이나 DNS 메시지의 흐름을 나타낸다.<br>
+Pod A · B · C는 읽기 쉽게 붙인 예시 이름이다.
 
-`replicas: 3`과 Pod 템플릿으로 nginx를 하나씩 실행하는 웹 Pod 3개를 만든다. `get pods`의 `IP`와 `NODE` 열에서 각 Pod의 주소와 배치된 노드를 확인한다. 노드 수와 배치는 클러스터마다 달라진다. 이후 Service를 추가해도 웹 Pod 수는 3개 그대로다.
+`replicas: 3`과 Pod 템플릿으로 nginx를 하나씩 실행하는 웹 Pod 3개를 만든다.<br>
+`get pods`의 `IP`와 `NODE` 열에서 각 Pod의 주소와 배치된 노드를 확인한다.<br>
+노드 수와 배치는 클러스터마다 달라진다.<br>
+이후 Service를 추가해도 웹 Pod 수는 3개 그대로다.
 
 <b>00-web-deployment.yaml</b>
 
@@ -90,6 +107,7 @@ kubectl cluster-info dump | grep -m 1 service-cluster-ip-range
 ```
 
 - Service는 Deployment 같은 다른 리소스와 마찬가지로 Label Selector로 연결할 Pod 목록을 관리한다. 고른 Pod들의 실제 IP:포트는 EndpointSlice에 기록된다.
+- 역할을 나누면, Service는 클라이언트가 접속할 지점을 제공하고 EndpointSlice는 요청을 넘길 대상의 주소와 준비 상태를 기록한다. 라벨이 맞아도 아직 트래픽을 받을 준비(`Ready`)가 되지 않은 Pod, 예를 들어 readinessProbe를 통과하지 못한 Pod는 준비되지 않은 대상으로 표시되어 분배에서 빠진다. 그래서 막 뜨는 중이거나 상태가 나쁜 Pod로는 요청이 가지 않는다.
 - ClusterIP로 들어온 요청은 대상 Pod들에 L4 계층에서 로드밸런싱된다.
 - ClusterIP뿐 아니라 클러스터 내부 DNS가 Service 이름을 이 IP에 연결해 주므로, Service 이름만으로도 통신할 수 있다. 이처럼 배포된 애플리케이션이 어디에 있는지 이름으로 찾아내는 장치를 <b>서비스 디스커버리</b>라고 한다. Docker Compose에서도 서비스명으로 바로 다른 컨테이너를 부를 수 있는데, 같은 개념이다.
 
@@ -122,11 +140,16 @@ kubectl -n default get endpointslice -l kubernetes.io/service-name=shop-internal
 kubectl -n default run shop-http-check --rm -i --restart=Never --image=busybox:1.36 -- wget -qO- http://shop-internal:8080
 ```
 
-`get svc`에는 Service IP와 `8080/TCP`가 나온다. EndpointSlice의 주소를 공통 준비 단계의 Pod IP와 비교한다. 마지막 명령은 임시 클라이언트 Pod에서 HTTP 요청을 한 번 보내고 종료한다. nginx 응답의 `Server address`에는 선택된 웹 Pod의 IP와 80번 포트가 보인다.
+`get svc`에는 Service IP와 `8080/TCP`가 나온다.<br>
+EndpointSlice의 주소를 공통 준비 단계의 Pod IP와 비교한다.<br>
+마지막 명령은 임시 클라이언트 Pod에서 HTTP 요청을 한 번 보내고 종료한다.<br>
+nginx 응답의 `Server address`에는 선택된 웹 Pod의 IP와 80번 포트가 보인다.
 
 <b>적용 후 구성과 연결 경로</b>
 
-`shop-internal` Service에 클러스터 내부용 가상 IP가 할당된다. 클러스터 DNS는 `shop-internal`을 이 IP로 해석한다. 쿠버네티스는 `app: storefront`에 맞는 Pod 주소와 준비 상태를 EndpointSlice에 기록하고, 클러스터 네트워크는 준비된 대상 중 하나로 새 연결을 보낸다.
+`shop-internal` Service에 클러스터 내부용 가상 IP가 할당된다.<br>
+클러스터 DNS는 `shop-internal`을 이 IP로 해석한다.<br>
+쿠버네티스는 `app: storefront`에 맞는 Pod 주소와 준비 상태를 EndpointSlice에 기록하고, 클러스터 네트워크는 준비된 대상 중 하나로 새 연결을 보낸다.
 
 ```mermaid
 flowchart TD
@@ -153,7 +176,8 @@ flowchart TD
 
 ### 실습 · 개발 PC에서 노드 IP로 접속한다
 
-노드 IP까지 통신할 수 있는 개발 PC에서 쇼핑몰을 열어 본다. 노드에 접속할 때 쓸 번호를 `31000`으로 정한다.
+노드 IP까지 통신할 수 있는 개발 PC에서 쇼핑몰을 열어 본다.<br>
+노드에 접속할 때 쓸 번호를 `31000`으로 정한다.
 
 <b>02-nodeport.yaml</b>
 
@@ -182,11 +206,16 @@ $nodeIP = Read-Host '이 PC에서 접근 가능한 노드 IP'
 curl.exe "http://${nodeIP}:31000/"
 ```
 
-`PORT(S)`의 `8080:31000/TCP`는 내부 Service 포트와 NodePort를 순서대로 표시한다. 마지막 명령에 응답한 Pod는 접속한 노드와 다른 노드에 있을 수도 있다. `31000`이 비어 있고 PC에서 해당 노드 IP의 TCP 31000에 접근할 수 있어야 이 경로를 시험할 수 있다.
+`PORT(S)`의 `8080:31000/TCP`는 내부 Service 포트와 NodePort를 순서대로 표시한다.<br>
+마지막 명령에 응답한 Pod는 접속한 노드와 다른 노드에 있을 수도 있다.<br>
+`31000`이 비어 있고 PC에서 해당 노드 IP의 TCP 31000에 접근할 수 있어야 이 경로를 시험할 수 있다.
 
 <b>적용 후 구성과 연결 경로</b>
 
-`shop-node` Service에 ClusterIP와 NodePort `31000`이 할당된다. 각 노드의 대상 인터페이스에 같은 번호의 전달 규칙이 생긴다. `8080`은 내부 Service 포트이고 `31000`은 노드로 들어오는 포트다. 두 경로 모두 웹 Pod의 `80`으로 이어진다.
+`shop-node` Service에 ClusterIP와 NodePort `31000`이 할당된다.<br>
+각 노드의 대상 인터페이스에 같은 번호의 전달 규칙이 생긴다.<br>
+`8080`은 내부 Service 포트이고 `31000`은 노드로 들어오는 포트다.<br>
+두 경로 모두 웹 Pod의 `80`으로 이어진다.
 
 ```mermaid
 flowchart TD
@@ -206,7 +235,12 @@ flowchart TD
   R -->|"이번 연결은 노드 B의 Pod로 전달"| P2
 ```
 
-NodePort에는 한계가 있다. 클라이언트가 어느 노드의 IP로 접속할지 직접 골라야 하고, 그 노드가 죽으면 다른 노드로 자동으로 넘어가 주지 않는다. 예를 들어 노드가 3개면 어느 노드로 접근해도 NodePort로 연결되지만, 어떤 노드가 살아 있는지는 클라이언트가 알 수 없다. 그래서 모든 노드를 바라보는 로드밸런서가 앞에 하나 더 필요하다. 브라우저는 NodePort에 직접 요청하는 대신 로드밸런서에 요청하고, 로드밸런서가 살아 있는 노드를 골라 보내면 이 단점이 사라진다. 이것이 다음 타입인 LoadBalancer다.
+NodePort에는 한계가 있다.<br>
+클라이언트가 어느 노드의 IP로 접속할지 직접 골라야 하고, 그 노드가 죽으면 다른 노드로 자동으로 넘어가 주지 않는다.<br>
+예를 들어 노드가 3개면 어느 노드로 접근해도 NodePort로 연결되지만, 어떤 노드가 살아 있는지는 클라이언트가 알 수 없다.<br>
+그래서 모든 노드를 바라보는 로드밸런서가 앞에 하나 더 필요하다.<br>
+브라우저는 NodePort에 직접 요청하는 대신 로드밸런서에 요청하고, 로드밸런서가 살아 있는 노드를 골라 보내면 이 단점이 사라진다.<br>
+이것이 다음 타입인 LoadBalancer다.
 
 ## 3. LoadBalancer
 
@@ -216,6 +250,27 @@ NodePort에는 한계가 있다. 클라이언트가 어느 노드의 IP로 접�
 
 - LoadBalancer 타입의 Service는 클라우드 프로바이더가 제공하는 로드밸런서와 연동되는 기능이다. Service를 만들면 클라우드 컨트롤러가 클러스터 밖에 로드밸런서를 <b>동적으로 생성</b>하고, Service를 지우면 함께 지운다.
 - 예를 들어 AWS에서는 기본 클라우드 컨트롤러가 Classic Load Balancer를, AWS Load Balancer Controller를 설치하면 NLB를 만든다. L4인 Service와 달리 L7 로드밸런서인 ALB는 Ingress로 구성한다.
+- 어떤 로드밸런서를 어떻게 만들지는 Service의 <b>어노테이션</b>으로 클라우드마다 지정한다. 예를 들어 AWS Load Balancer Controller가 이 Service를 맡아 NLB를 만들게 하려면 다음 어노테이션을 붙인다. 내부 전용 LB로 바꾸는 것 같은 다른 설정도 같은 방식으로 어노테이션을 추가한다.
+
+```yaml
+apiVersion: v1
+kind: Service
+metadata:
+  name: public-api-lb
+  annotations:
+    # AWS Load Balancer Controller가 NLB를 프로비저닝하게 한다
+    service.beta.kubernetes.io/aws-load-balancer-type: external
+spec:
+  type: LoadBalancer
+  selector:
+    app: gateway-api
+  ports:
+    - name: http
+      protocol: TCP
+      port: 80         # 외부 LB 리스너 포트
+      targetPort: 8080 # 컨테이너 포트
+```
+
 - 클라우드가 아닌 환경(온프레미스, minikube 같은 로컬 개발 클러스터)에는 로드밸런서를 만들어 줄 주체가 없어서, 그대로 쓰면 주소가 할당되지 않는다. 이때는 MetalLB 같은 기술을 설치하거나, minikube라면 `minikube tunnel`을 실행해 LoadBalancer 타입을 쓸 수 있다.
 - LoadBalancer Service에도 ClusterIP가 할당된다. 외부 로드밸런서는 구현에 따라 노드의 NodePort를 거쳐 전달하거나 Pod IP로 직접 전달한다.
 
@@ -249,11 +304,17 @@ $lbAddress = Read-Host '할당된 IP 또는 호스트 이름'
 curl.exe "http://${lbAddress}:8080/"
 ```
 
-`EXTERNAL-IP` 열에는 숫자 IP나 호스트 이름이 표시된다. 해당 주소에 접근 가능한 PC에서 호출하면 nginx 응답이 온다. 로드밸런서 연동이 없는 환경에서는 주소가 `\<pending>`으로 남을 수 있다. NodePort를 사용하는 구현에서는 `shop-lb`가 자체로 할당받은 포트를 쓰며, 앞 예제의 `shop-node:31000`에 의존하지 않는다.
+`EXTERNAL-IP` 열에는 숫자 IP나 호스트 이름이 표시된다.<br>
+해당 주소에 접근 가능한 PC에서 호출하면 nginx 응답이 온다.<br>
+로드밸런서 연동이 없는 환경에서는 주소가 `\<pending>`으로 남을 수 있다.<br>
+NodePort를 사용하는 구현에서는 `shop-lb`가 자체로 할당받은 포트를 쓰며, 앞 예제의 `shop-node:31000`에 의존하지 않는다.
 
 <b>적용 후 구성과 연결 경로</b>
 
-`shop-lb` Service를 만들면 연동된 컨트롤러가 로드밸런서를 구성하고 접속 IP 또는 호스트 이름을 Service 상태에 기록한다. 이 YAML은 로드밸런서의 8080번 포트와 웹 Pod의 80번 포트를 연결한다. 아래는 노드를 거치는 환경의 예다. 구현에 따라 로드밸런서가 Pod IP를 직접 대상으로 삼을 수도 있다.
+`shop-lb` Service를 만들면 연동된 컨트롤러가 로드밸런서를 구성하고 접속 IP 또는 호스트 이름을 Service 상태에 기록한다.<br>
+이 YAML은 로드밸런서의 8080번 포트와 웹 Pod의 80번 포트를 연결한다.<br>
+아래는 노드를 거치는 환경의 예다.<br>
+구현에 따라 로드밸런서가 Pod IP를 직접 대상으로 삼을 수도 있다.
 
 ```mermaid
 flowchart TD
@@ -280,7 +341,8 @@ flowchart TD
 
 ### 실습 · 외부 시스템을 클러스터 안의 별칭으로 찾는다
 
-앱이 `partner-api`라는 이름으로 외부 시스템을 찾게 한다. 실습에서는 외부 도메인으로 `example.com`을 사용하고 DNS 응답을 관찰한다.
+앱이 `partner-api`라는 이름으로 외부 시스템을 찾게 한다.<br>
+실습에서는 외부 도메인으로 `example.com`을 사용하고 DNS 응답을 관찰한다.
 
 <b>04-externalname.yaml</b>
 
@@ -302,11 +364,17 @@ kubectl -n default get svc partner-api
 kubectl -n default run shop-dns-check --rm -i --restart=Never --image=busybox:1.36 -- nslookup -type=CNAME partner-api.default.svc.cluster.local.
 ```
 
-`get svc`의 타입은 `ExternalName`이고 `CLUSTER-IP`는 `\<none>`이다. 마지막 명령에서 `example.com`을 가리키는 CNAME을 확인한다. 이 명령이 시험하는 범위는 그림의 ① · ②이고, ③은 이후 앱이 실제로 통신할 때의 경로다. DNS 접미사가 다른 클러스터에서는 `cluster.local`을 해당 접미사로 바꾼다.
+`get svc`의 타입은 `ExternalName`이고 `CLUSTER-IP`는 `\<none>`이다.<br>
+마지막 명령에서 `example.com`을 가리키는 CNAME을 확인한다.<br>
+이 명령이 시험하는 범위는 그림의 ① · ②이고, ③은 이후 앱이 실제로 통신할 때의 경로다.<br>
+DNS 접미사가 다른 클러스터에서는 `cluster.local`을 해당 접미사로 바꾼다.
 
 <b>적용 후 구성과 연결 경로</b>
 
-`partner-api` Service를 만들면 클러스터 DNS가 그 이름을 `example.com`의 CNAME(별칭)으로 응답한다. 이 구성의 결과는 DNS 이름 하나다. 웹 Pod, 전용 가상 IP, 트래픽을 중계하는 프록시는 생기지 않는다. 외부 서버는 이미 존재하며 클라이언트가 DNS 조회 후 직접 연결한다.
+`partner-api` Service를 만들면 클러스터 DNS가 그 이름을 `example.com`의 CNAME(별칭)으로 응답한다.<br>
+이 구성의 결과는 DNS 이름 하나다.<br>
+웹 Pod, 전용 가상 IP, 트래픽을 중계하는 프록시는 생기지 않는다.<br>
+외부 서버는 이미 존재하며 클라이언트가 DNS 조회 후 직접 연결한다.
 
 ```mermaid
 flowchart TD
