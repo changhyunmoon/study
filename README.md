@@ -5,7 +5,7 @@
 ## 목차
 
 <!-- tree:start -->
-> 글 **31**편 · 주제 **9**개 &nbsp;·&nbsp; <sub>대분류를 누르면 펼쳐집니다.</sub>
+> 글 **34**편 · 주제 **9**개 &nbsp;·&nbsp; <sub>대분류를 누르면 펼쳐집니다.</sub>
 
 <details>
 <summary><b>자료구조</b> &nbsp;<sub>주제 3 · 글 7</sub></summary>
@@ -24,10 +24,11 @@
 </details>
 
 <details>
-<summary><b>Backend</b> &nbsp;<sub>주제 2 · 글 2</sub></summary>
+<summary><b>Backend</b> &nbsp;<sub>주제 2 · 글 3</sub></summary>
 
-- **[Java](03.Backend/Java/)** <sub>1편</sub>
+- **[Java](03.Backend/Java/)** <sub>2편</sub>
   - [try-with-resources와 AutoCloseable · Closeable](03.Backend/Java/try-with-resources와%20AutoCloseable%20·%20Closeable/)
+  - [JSON 직렬화 · 역직렬화: Gson과 Jackson ObjectMapper](03.Backend/Java/JSON%20직렬화%20·%20역직렬화%20-%20Gson과%20Jackson%20ObjectMapper/)
 - **[Spring](03.Backend/Spring/)** <sub>1편</sub>
   - [RestTemplate과 WebClient](03.Backend/Spring/RestTemplate과%20WebClient/)
 
@@ -68,12 +69,14 @@
 </details>
 
 <details>
-<summary><b>자격증</b> &nbsp;<sub>주제 1 · 글 3</sub></summary>
+<summary><b>자격증</b> &nbsp;<sub>주제 1 · 글 5</sub></summary>
 
-- **[CKA](07.자격증/CKA/)** <sub>3편</sub>
+- **[CKA](07.자격증/CKA/)** <sub>5편</sub>
   - [쿠버네티스 클러스터 구조와 동작 원리](07.자격증/CKA/쿠버네티스%20클러스터%20구조와%20동작%20원리/)
   - [기출: 삭제된 MariaDB Deployment를 기존 PV로 복구하기](07.자격증/CKA/기출%20-%20삭제된%20MariaDB%20Deployment를%20기존%20PV로%20복구하기/)
   - [기출: NetworkPolicy를 지원하는 CNI 설치하기 (Flannel vs Calico)](07.자격증/CKA/기출%20-%20NetworkPolicy를%20지원하는%20CNI%20설치하기%20%28Flannel%20vs%20Calico%29/)
+  - [기출: ConfigMap을 수정해 Nginx에 TLSv1.3만 허용하기](07.자격증/CKA/기출%20-%20ConfigMap을%20수정해%20Nginx에%20TLSv1.3만%20허용하기/)
+  - [기출: Ingress를 Gateway API(Gateway · HTTPRoute)로 마이그레이션하기](07.자격증/CKA/기출%20-%20Ingress를%20Gateway%20API%28Gateway%20·%20HTTPRoute%29로%20마이그레이션하기/)
 
 </details>
 <!-- tree:end -->
