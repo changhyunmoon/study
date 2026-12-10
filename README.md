@@ -5,7 +5,7 @@
 ## 목차
 
 <!-- tree:start -->
-> 글 **34**편 · 주제 **9**개 &nbsp;·&nbsp; <sub>대분류를 누르면 펼쳐집니다.</sub>
+> 글 **35**편 · 주제 **9**개 &nbsp;·&nbsp; <sub>대분류를 누르면 펼쳐집니다.</sub>
 
 <details>
 <summary><b>자료구조</b> &nbsp;<sub>주제 3 · 글 7</sub></summary>
@@ -24,9 +24,10 @@
 </details>
 
 <details>
-<summary><b>Backend</b> &nbsp;<sub>주제 2 · 글 3</sub></summary>
+<summary><b>Backend</b> &nbsp;<sub>주제 2 · 글 4</sub></summary>
 
-- **[Java](03.Backend/Java/)** <sub>2편</sub>
+- **[Java](03.Backend/Java/)** <sub>3편</sub>
+  - [Enum 활용과 EnumSet · EnumMap 내부 구조](03.Backend/Java/Enum%20활용과%20EnumSet%20·%20EnumMap%20내부%20구조/)
   - [try-with-resources와 AutoCloseable · Closeable](03.Backend/Java/try-with-resources와%20AutoCloseable%20·%20Closeable/)
   - [JSON 직렬화 · 역직렬화: Gson과 Jackson ObjectMapper](03.Backend/Java/JSON%20직렬화%20·%20역직렬화%20-%20Gson과%20Jackson%20ObjectMapper/)
 - **[Spring](03.Backend/Spring/)** <sub>1편</sub>
