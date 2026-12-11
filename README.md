@@ -5,7 +5,7 @@
 ## 목차
 
 <!-- tree:start -->
-> 글 **35**편 · 주제 **9**개 &nbsp;·&nbsp; <sub>대분류를 누르면 펼쳐집니다.</sub>
+> 글 **38**편 · 주제 **10**개 &nbsp;·&nbsp; <sub>대분류를 누르면 펼쳐집니다.</sub>
 
 <details>
 <summary><b>자료구조</b> &nbsp;<sub>주제 3 · 글 7</sub></summary>
@@ -24,20 +24,23 @@
 </details>
 
 <details>
-<summary><b>Backend</b> &nbsp;<sub>주제 2 · 글 4</sub></summary>
+<summary><b>Backend</b> &nbsp;<sub>주제 2 · 글 5</sub></summary>
 
 - **[Java](03.Backend/Java/)** <sub>3편</sub>
   - [Enum 활용과 EnumSet · EnumMap 내부 구조](03.Backend/Java/Enum%20활용과%20EnumSet%20·%20EnumMap%20내부%20구조/)
   - [try-with-resources와 AutoCloseable · Closeable](03.Backend/Java/try-with-resources와%20AutoCloseable%20·%20Closeable/)
   - [JSON 직렬화 · 역직렬화: Gson과 Jackson ObjectMapper](03.Backend/Java/JSON%20직렬화%20·%20역직렬화%20-%20Gson과%20Jackson%20ObjectMapper/)
-- **[Spring](03.Backend/Spring/)** <sub>1편</sub>
+- **[Spring](03.Backend/Spring/)** <sub>2편</sub>
   - [RestTemplate과 WebClient](03.Backend/Spring/RestTemplate과%20WebClient/)
+  - [Spring Profile로 환경별 설정 나누기](03.Backend/Spring/Spring%20Profile로%20환경별%20설정%20나누기/)
 
 </details>
 
 <details>
-<summary><b>Database</b> &nbsp;<sub>주제 2 · 글 13</sub></summary>
+<summary><b>Database</b> &nbsp;<sub>주제 3 · 글 14</sub></summary>
 
+- **[SQL](04.Database/SQL/)** <sub>1편</sub>
+  - [CTE(WITH 절)와 재귀 CTE, View와의 차이](04.Database/SQL/CTE%28WITH%20절%29와%20재귀%20CTE,%20View와의%20차이/)
 - **[데이터베이스 아키텍처 노트](04.Database/데이터베이스%20아키텍처%20노트/)** <sub>1편</sub>
   1. [파티셔닝: 파티션 프루닝과 수평·수직·기능 파티셔닝](04.Database/데이터베이스%20아키텍처%20노트/01.%20파티셔닝%20-%20파티션%20프루닝과%20수평·수직·기능%20파티셔닝/)
 - **[오라클 SQL 튜닝 노트](04.Database/오라클%20SQL%20튜닝%20노트/)** <sub>12편</sub>
@@ -70,14 +73,15 @@
 </details>
 
 <details>
-<summary><b>자격증</b> &nbsp;<sub>주제 1 · 글 5</sub></summary>
+<summary><b>자격증</b> &nbsp;<sub>주제 1 · 글 6</sub></summary>
 
-- **[CKA](07.자격증/CKA/)** <sub>5편</sub>
+- **[CKA](07.자격증/CKA/)** <sub>6편</sub>
   - [쿠버네티스 클러스터 구조와 동작 원리](07.자격증/CKA/쿠버네티스%20클러스터%20구조와%20동작%20원리/)
   - [기출: 삭제된 MariaDB Deployment를 기존 PV로 복구하기](07.자격증/CKA/기출%20-%20삭제된%20MariaDB%20Deployment를%20기존%20PV로%20복구하기/)
   - [기출: NetworkPolicy를 지원하는 CNI 설치하기 (Flannel vs Calico)](07.자격증/CKA/기출%20-%20NetworkPolicy를%20지원하는%20CNI%20설치하기%20%28Flannel%20vs%20Calico%29/)
   - [기출: ConfigMap을 수정해 Nginx에 TLSv1.3만 허용하기](07.자격증/CKA/기출%20-%20ConfigMap을%20수정해%20Nginx에%20TLSv1.3만%20허용하기/)
   - [기출: Ingress를 Gateway API(Gateway · HTTPRoute)로 마이그레이션하기](07.자격증/CKA/기출%20-%20Ingress를%20Gateway%20API%28Gateway%20·%20HTTPRoute%29로%20마이그레이션하기/)
+  - [기출: HPA로 Deployment 자동 확장하기 (축소 안정화 기간 포함)](07.자격증/CKA/기출%20-%20HPA로%20Deployment%20자동%20확장하기%20%28축소%20안정화%20기간%20포함%29/)
 
 </details>
 <!-- tree:end -->
