@@ -5,7 +5,7 @@
 ## 목차
 
 <!-- tree:start -->
-> 글 **38**편 · 주제 **10**개 &nbsp;·&nbsp; <sub>대분류를 누르면 펼쳐집니다.</sub>
+> 글 **39**편 · 주제 **11**개 &nbsp;·&nbsp; <sub>대분류를 누르면 펼쳐집니다.</sub>
 
 <details>
 <summary><b>자료구조</b> &nbsp;<sub>주제 3 · 글 7</sub></summary>
@@ -60,7 +60,7 @@
 </details>
 
 <details>
-<summary><b>Infra</b> &nbsp;<sub>주제 1 · 글 6</sub></summary>
+<summary><b>Infra</b> &nbsp;<sub>주제 2 · 글 7</sub></summary>
 
 - **[쿠버네티스](05.Infra/쿠버네티스/)** <sub>6편</sub>
   - [쿠버네티스 오브젝트와 매니페스트 기본 구조](05.Infra/쿠버네티스/쿠버네티스%20오브젝트와%20매니페스트%20기본%20구조/)
@@ -69,6 +69,8 @@
   - [쿠버네티스 네트워크: Namespace · CNI · Flannel · Service로 패킷 따라가기](05.Infra/쿠버네티스/쿠버네티스%20네트워크%20-%20Namespace%20·%20CNI%20·%20Flannel%20·%20Service로%20패킷%20따라가기/)
   - [Service 타입 네 가지: ClusterIP · NodePort · LoadBalancer · ExternalName 실습](05.Infra/쿠버네티스/Service%20타입%20네%20가지%20-%20ClusterIP%20·%20NodePort%20·%20LoadBalancer%20·%20ExternalName%20실습/)
   - [PV · PVC · StorageClass와 볼륨 프로비저닝 흐름](05.Infra/쿠버네티스/PV%20·%20PVC%20·%20StorageClass와%20볼륨%20프로비저닝%20흐름/)
+- **[OpenShift](05.Infra/OpenShift/)** <sub>1편</sub>
+  - [OpenShift란: 쿠버네티스와의 차이와 플랫폼 아키텍처](05.Infra/OpenShift/OpenShift란%20-%20쿠버네티스와의%20차이와%20플랫폼%20아키텍처/)
 
 </details>
 
