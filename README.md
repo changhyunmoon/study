@@ -5,7 +5,7 @@
 ## 목차
 
 <!-- tree:start -->
-> 글 **43**편 · 주제 **11**개 &nbsp;·&nbsp; <sub>대분류를 누르면 펼쳐집니다.</sub>
+> 글 **44**편 · 주제 **11**개 &nbsp;·&nbsp; <sub>대분류를 누르면 펼쳐집니다.</sub>
 
 <details>
 <summary><b>자료구조</b> &nbsp;<sub>주제 3 · 글 7</sub></summary>
@@ -24,7 +24,7 @@
 </details>
 
 <details>
-<summary><b>Backend</b> &nbsp;<sub>주제 2 · 글 9</sub></summary>
+<summary><b>Backend</b> &nbsp;<sub>주제 2 · 글 10</sub></summary>
 
 - **[Java](03.Backend/Java/)** <sub>7편</sub>
   - [Enum 활용과 EnumSet · EnumMap 내부 구조](03.Backend/Java/Enum%20활용과%20EnumSet%20·%20EnumMap%20내부%20구조/)
@@ -34,7 +34,8 @@
   - [직렬화 프록시 패턴: writeReplace와 readResolve](03.Backend/Java/직렬화%20프록시%20패턴%20-%20writeReplace와%20readResolve/)
   - [JSON 직렬화 · 역직렬화: Gson과 Jackson ObjectMapper](03.Backend/Java/JSON%20직렬화%20·%20역직렬화%20-%20Gson과%20Jackson%20ObjectMapper/)
   - [Protocol Buffers: JSON보다 작고 빠른 바이너리 직렬화](03.Backend/Java/Protocol%20Buffers%20-%20JSON보다%20작고%20빠른%20바이너리%20직렬화/)
-- **[Spring](03.Backend/Spring/)** <sub>2편</sub>
+- **[Spring](03.Backend/Spring/)** <sub>3편</sub>
+  - [javax.servlet과 jakarta.servlet: Servlet API 패키지 전환과 버전 호환성](03.Backend/Spring/javax.servlet과%20jakarta.servlet%20-%20Servlet%20API%20패키지%20전환과%20버전%20호환성/)
   - [RestTemplate과 WebClient](03.Backend/Spring/RestTemplate과%20WebClient/)
   - [Spring Profile로 환경별 설정 나누기](03.Backend/Spring/Spring%20Profile로%20환경별%20설정%20나누기/)
 
