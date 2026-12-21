@@ -5,7 +5,7 @@
 ## 목차
 
 <!-- tree:start -->
-> 글 **44**편 · 주제 **11**개 &nbsp;·&nbsp; <sub>대분류를 누르면 펼쳐집니다.</sub>
+> 글 **47**편 · 주제 **12**개 &nbsp;·&nbsp; <sub>대분류를 누르면 펼쳐집니다.</sub>
 
 <details>
 <summary><b>자료구조</b> &nbsp;<sub>주제 3 · 글 7</sub></summary>
@@ -42,9 +42,10 @@
 </details>
 
 <details>
-<summary><b>Database</b> &nbsp;<sub>주제 3 · 글 14</sub></summary>
+<summary><b>Database</b> &nbsp;<sub>주제 3 · 글 15</sub></summary>
 
-- **[SQL](04.Database/SQL/)** <sub>1편</sub>
+- **[SQL](04.Database/SQL/)** <sub>2편</sub>
+  - [View(뷰)의 개념과 장단점, PostgreSQL에서 뷰가 참조하는 컬럼 바꾸기](04.Database/SQL/View%28뷰%29의%20개념과%20장단점,%20PostgreSQL에서%20뷰가%20참조하는%20컬럼%20바꾸기/)
   - [CTE(WITH 절)와 재귀 CTE, View와의 차이](04.Database/SQL/CTE%28WITH%20절%29와%20재귀%20CTE,%20View와의%20차이/)
 - **[데이터베이스 아키텍처 노트](04.Database/데이터베이스%20아키텍처%20노트/)** <sub>1편</sub>
   1. [파티셔닝: 파티션 프루닝과 수평·수직·기능 파티셔닝](04.Database/데이터베이스%20아키텍처%20노트/01.%20파티셔닝%20-%20파티션%20프루닝과%20수평·수직·기능%20파티셔닝/)
@@ -65,10 +66,11 @@
 </details>
 
 <details>
-<summary><b>Infra</b> &nbsp;<sub>주제 2 · 글 7</sub></summary>
+<summary><b>Infra</b> &nbsp;<sub>주제 2 · 글 8</sub></summary>
 
-- **[쿠버네티스](05.Infra/쿠버네티스/)** <sub>6편</sub>
+- **[쿠버네티스](05.Infra/쿠버네티스/)** <sub>7편</sub>
   - [쿠버네티스 오브젝트와 매니페스트 기본 구조](05.Infra/쿠버네티스/쿠버네티스%20오브젝트와%20매니페스트%20기본%20구조/)
+  - [Pod: 컨테이너를 Pod로 묶는 이유와 구성 기준](05.Infra/쿠버네티스/Pod%20-%20컨테이너를%20Pod로%20묶는%20이유와%20구성%20기준/)
   - [Deployment 구성과 업데이트 전략](05.Infra/쿠버네티스/Deployment%20구성과%20업데이트%20전략/)
   - [Deployment 밖의 주요 오브젝트: 노출 · 설정 · 상태 · 스토리지 · 자가 치유](05.Infra/쿠버네티스/Deployment%20밖의%20주요%20오브젝트%20-%20노출%20·%20설정%20·%20상태%20·%20스토리지%20·%20자가%20치유/)
   - [쿠버네티스 네트워크: Namespace · CNI · Flannel · Service로 패킷 따라가기](05.Infra/쿠버네티스/쿠버네티스%20네트워크%20-%20Namespace%20·%20CNI%20·%20Flannel%20·%20Service로%20패킷%20따라가기/)
@@ -76,6 +78,14 @@
   - [PV · PVC · StorageClass와 볼륨 프로비저닝 흐름](05.Infra/쿠버네티스/PV%20·%20PVC%20·%20StorageClass와%20볼륨%20프로비저닝%20흐름/)
 - **[OpenShift](05.Infra/OpenShift/)** <sub>1편</sub>
   - [OpenShift란: 쿠버네티스와의 차이와 플랫폼 아키텍처](05.Infra/OpenShift/OpenShift란%20-%20쿠버네티스와의%20차이와%20플랫폼%20아키텍처/)
+
+</details>
+
+<details>
+<summary><b>트러블슈팅</b> &nbsp;<sub>주제 1 · 글 1</sub></summary>
+
+- **[Java](06.트러블슈팅/Java/)** <sub>1편</sub>
+  - [JDK 21 전환 후 JAX-WS 구현체가 없어 vCenter(SOAP) 연결이 실패할 때](06.트러블슈팅/Java/JDK%2021%20전환%20후%20JAX-WS%20구현체가%20없어%20vCenter%28SOAP%29%20연결이%20실패할%20때/)
 
 </details>
 
