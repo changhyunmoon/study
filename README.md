@@ -5,7 +5,7 @@
 ## 목차
 
 <!-- tree:start -->
-> 글 **49**편 · 주제 **12**개 &nbsp;·&nbsp; <sub>대분류를 누르면 펼쳐집니다.</sub>
+> 글 **50**편 · 주제 **13**개 &nbsp;·&nbsp; <sub>대분류를 누르면 펼쳐집니다.</sub>
 
 <details>
 <summary><b>자료구조</b> &nbsp;<sub>주제 3 · 글 7</sub></summary>
@@ -24,7 +24,7 @@
 </details>
 
 <details>
-<summary><b>Backend</b> &nbsp;<sub>주제 2 · 글 12</sub></summary>
+<summary><b>Backend</b> &nbsp;<sub>주제 3 · 글 13</sub></summary>
 
 - **[Java](03.Backend/Java/)** <sub>7편</sub>
   - [Enum 활용과 EnumSet · EnumMap 내부 구조](03.Backend/Java/Enum%20활용과%20EnumSet%20·%20EnumMap%20내부%20구조/)
@@ -40,6 +40,8 @@
   - [RestTemplate과 WebClient](03.Backend/Spring/RestTemplate과%20WebClient/)
   - [Spring Profile로 환경별 설정 나누기](03.Backend/Spring/Spring%20Profile로%20환경별%20설정%20나누기/)
   - [Spring Assert로 값 검증하기: 메서드 종류와 if 문과의 성능 비교](03.Backend/Spring/Spring%20Assert로%20값%20검증하기%20-%20메서드%20종류와%20if%20문과의%20성능%20비교/)
+- **[JPA](03.Backend/JPA/)** <sub>1편</sub>
+  - [QueryDSL Projection: 조회 결과를 DTO로 받는 fields와 bean 방식](03.Backend/JPA/QueryDSL%20Projection%20-%20조회%20결과를%20DTO로%20받는%20fields와%20bean%20방식/)
 
 </details>
 
