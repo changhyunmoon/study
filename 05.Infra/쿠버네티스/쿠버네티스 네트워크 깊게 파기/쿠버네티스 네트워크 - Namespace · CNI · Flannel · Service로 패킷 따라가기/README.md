@@ -475,3 +475,11 @@ NetworkPolicy는 쿠버네티스 API일 뿐이고, 실제로 패킷을 막는 �
 > - <b>다른 노드</b>: 물리 네트워크는 Pod 대역을 모른다 → 경로를 알려 주거나(Native Routing) 노드 주소로 포장한다(VXLAN, flannel.1, UDP 8472, MTU −50).
 > - <b>Service</b>: 이름 → CoreDNS → ClusterIP(가상) → kube-proxy의 iptables DNAT → 실제 Pod. 응답은 conntrack이 되돌린다.
 > - <b>NetworkPolicy</b>가 필요하면 Flannel이 아니라 Calico · Cilium.
+
+<!-- series:start -->
+
+---
+
+다음 글: [Service 타입 네 가지: ClusterIP · NodePort · LoadBalancer · ExternalName 실습](../Service%20타입%20네%20가지%20-%20ClusterIP%20·%20NodePort%20·%20LoadBalancer%20·%20ExternalName%20실습/)
+
+<!-- series:end -->

@@ -389,3 +389,11 @@ flowchart TD
 ```
 
 동작 원리와 구현별 차이는 [Kubernetes Service 공식 문서](https://kubernetes.io/ko/docs/concepts/services-networking/service/)에서 확인할 수 있다.
+
+<!-- series:start -->
+
+---
+
+이전 글: [쿠버네티스 네트워크: Namespace · CNI · Flannel · Service로 패킷 따라가기](../쿠버네티스%20네트워크%20-%20Namespace%20·%20CNI%20·%20Flannel%20·%20Service로%20패킷%20따라가기/)
+
+<!-- series:end -->
