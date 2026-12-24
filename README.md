@@ -5,7 +5,7 @@
 ## 목차
 
 <!-- tree:start -->
-> 글 **51**편 · 주제 **14**개 &nbsp;·&nbsp; <sub>대분류를 누르면 펼쳐집니다.</sub>
+> 글 **50**편 · 주제 **14**개 &nbsp;·&nbsp; <sub>대분류를 누르면 펼쳐집니다.</sub>
 
 <details>
 <summary><b>자료구조</b> &nbsp;<sub>주제 3 · 글 6</sub></summary>
@@ -23,16 +23,15 @@
 </details>
 
 <details>
-<summary><b>Backend</b> &nbsp;<sub>주제 3 · 글 14</sub></summary>
+<summary><b>Backend</b> &nbsp;<sub>주제 3 · 글 13</sub></summary>
 
-- **[Java](03.Backend/Java/)** <sub>6편</sub>
+- **[Java](03.Backend/Java/)** <sub>5편</sub>
   - [Enum 활용과 EnumSet · EnumMap 내부 구조](03.Backend/Java/Enum%20활용과%20EnumSet%20·%20EnumMap%20내부%20구조/)
   - [try-with-resources와 AutoCloseable · Closeable](03.Backend/Java/try-with-resources와%20AutoCloseable%20·%20Closeable/)
   - **[Java 직렬화 깊게 파기](03.Backend/Java/Java%20직렬화%20깊게%20파기/)** <sub>2편</sub>
     1. [Java 직렬화: Serializable · serialVersionUID · 직렬화 프록시 패턴](03.Backend/Java/Java%20직렬화%20깊게%20파기/Java%20직렬화%20-%20Serializable%20·%20serialVersionUID%20·%20직렬화%20프록시%20패턴/)
     2. [Java 직렬화 · 역직렬화 동작 원리: JDK 소스로 따라가기](03.Backend/Java/Java%20직렬화%20깊게%20파기/Java%20직렬화%20·%20역직렬화%20동작%20원리%20-%20JDK%20소스로%20따라가기/)
-  - [JSON 직렬화 · 역직렬화: Gson과 Jackson ObjectMapper](03.Backend/Java/JSON%20직렬화%20·%20역직렬화%20-%20Gson과%20Jackson%20ObjectMapper/)
-  - [Protocol Buffers: JSON보다 작고 빠른 바이너리 직렬화](03.Backend/Java/Protocol%20Buffers%20-%20JSON보다%20작고%20빠른%20바이너리%20직렬화/)
+  - [JSON과 Protocol Buffers 직렬화: Gson · Jackson ObjectMapper · ProtoBuf](03.Backend/Java/JSON과%20Protocol%20Buffers%20직렬화%20-%20Gson%20·%20Jackson%20ObjectMapper%20·%20ProtoBuf/)
 - **[Spring](03.Backend/Spring/)** <sub>7편</sub>
   - [javax.servlet과 jakarta.servlet: Servlet API 패키지 전환과 버전 호환성](03.Backend/Spring/javax.servlet과%20jakarta.servlet%20-%20Servlet%20API%20패키지%20전환과%20버전%20호환성/)
   - **[DispatcherServlet 깊게 파기](03.Backend/Spring/DispatcherServlet%20깊게%20파기/)** <sub>2편</sub>
