@@ -493,3 +493,11 @@ forward는 같은 스레드에서 `DispatcherServlet`을 한 번 더 거치므�
 
 - <b>깊은 상속</b> : `init()` 하나를 이해하려고 클래스 여러 개를 오가야 한다. 서블릿 표준을 상속해야 하는 프레임워크라서 택한 구조이다. 일반 업무 코드에서는 위의 결제 예시처럼 인터페이스로 나누는 편이 보통 낫다.
 - <b>null에 의미 담기</b> : `HandlerAdapter.handle()`이 null을 반환하면 "응답을 이미 처리했으니 뷰를 렌더링하지 말라"는 뜻이다. 코드만 봐서는 알기 어려우므로, 직접 만들 때는 의미가 드러나는 타입이나 이름을 쓰는 것이 좋다.
+
+<!-- series:start -->
+
+---
+
+다음 글: [HandlerMapping · HandlerInterceptor · HandlerAdapter: 컨트롤러를 찾고 실행하는 과정](../HandlerMapping%20·%20HandlerInterceptor%20·%20HandlerAdapter%20-%20컨트롤러를%20찾고%20실행하는%20과정/)
+
+<!-- series:end -->

@@ -207,3 +207,11 @@ DispatcherServlet.doDispatch()
   6. 예외 처리 / 뷰 렌더링
   7. afterCompletion     마무리
 ```
+
+<!-- series:start -->
+
+---
+
+이전 글: [DispatcherServlet의 상속 구조와 요청 처리 흐름](../DispatcherServlet의%20상속%20구조와%20요청%20처리%20흐름/)
+
+<!-- series:end -->

@@ -36,8 +36,9 @@
   - [Protocol Buffers: JSON보다 작고 빠른 바이너리 직렬화](03.Backend/Java/Protocol%20Buffers%20-%20JSON보다%20작고%20빠른%20바이너리%20직렬화/)
 - **[Spring](03.Backend/Spring/)** <sub>7편</sub>
   - [javax.servlet과 jakarta.servlet: Servlet API 패키지 전환과 버전 호환성](03.Backend/Spring/javax.servlet과%20jakarta.servlet%20-%20Servlet%20API%20패키지%20전환과%20버전%20호환성/)
-  - [DispatcherServlet의 상속 구조와 요청 처리 흐름](03.Backend/Spring/DispatcherServlet의%20상속%20구조와%20요청%20처리%20흐름/)
-  - [HandlerMapping · HandlerInterceptor · HandlerAdapter: 컨트롤러를 찾고 실행하는 과정](03.Backend/Spring/HandlerMapping%20·%20HandlerInterceptor%20·%20HandlerAdapter%20-%20컨트롤러를%20찾고%20실행하는%20과정/)
+  - **[DispatcherServlet 깊게 파기](03.Backend/Spring/DispatcherServlet%20깊게%20파기/)** <sub>2편</sub>
+    1. [DispatcherServlet의 상속 구조와 요청 처리 흐름](03.Backend/Spring/DispatcherServlet%20깊게%20파기/DispatcherServlet의%20상속%20구조와%20요청%20처리%20흐름/)
+    2. [HandlerMapping · HandlerInterceptor · HandlerAdapter: 컨트롤러를 찾고 실행하는 과정](03.Backend/Spring/DispatcherServlet%20깊게%20파기/HandlerMapping%20·%20HandlerInterceptor%20·%20HandlerAdapter%20-%20컨트롤러를%20찾고%20실행하는%20과정/)
   - [타임리프 기본 문법: th:text · th:utext · th:attr와 인라인 출력](03.Backend/Spring/타임리프%20기본%20문법%20-%20th%20-text%20·%20th%20-utext%20·%20th%20-attr와%20인라인%20출력/)
   - [RestTemplate과 WebClient](03.Backend/Spring/RestTemplate과%20WebClient/)
   - [Spring Profile로 환경별 설정 나누기](03.Backend/Spring/Spring%20Profile로%20환경별%20설정%20나누기/)
