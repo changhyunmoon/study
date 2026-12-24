@@ -107,3 +107,11 @@ private void readObject(ObjectInputStream ois) throws IOException, ClassNotFound
 이 메서드들은 인터페이스 메서드가 아니라 이름과 시그니처로 찾아 호출된다.<br>
 그래서 이름 · 접근 제어자 · 파라미터가 하나라도 다르면 오류 없이 무시된다.<br>
 내부에서 어떻게 찾고 부르는지는 [Java 직렬화 · 역직렬화 동작 원리: JDK 소스로 따라가기](https://app.notion.com/p/439c64b6af27815c841fcc5ca9d5002d)에서 JDK 소스로 따라간다.
+
+<!-- series:start -->
+
+---
+
+다음 글: [Java 직렬화 · 역직렬화 동작 원리: JDK 소스로 따라가기](../Java%20직렬화%20·%20역직렬화%20동작%20원리%20-%20JDK%20소스로%20따라가기/)
+
+<!-- series:end -->

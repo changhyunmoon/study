@@ -622,3 +622,12 @@ oos.writeObject(person);      // 같은 객체 → 참조 번호만 기록. 읽�
 1. 생성자 · getter · setter를 거치지 않는다.
 2. 그래프 전체를 재귀로 따라간다.
 3. 이름과 UID로 클래스를 맞춘다.
+
+<!-- series:start -->
+
+---
+
+이전 글: [Java 직렬화: Serializable과 serialVersionUID](../Java%20직렬화%20-%20Serializable과%20serialVersionUID/)<br>
+다음 글: [직렬화 프록시 패턴: writeReplace와 readResolve](../직렬화%20프록시%20패턴%20-%20writeReplace와%20readResolve/)
+
+<!-- series:end -->
