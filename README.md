@@ -5,7 +5,7 @@
 ## 목차
 
 <!-- tree:start -->
-> 글 **52**편 · 주제 **13**개 &nbsp;·&nbsp; <sub>대분류를 누르면 펼쳐집니다.</sub>
+> 글 **53**편 · 주제 **14**개 &nbsp;·&nbsp; <sub>대분류를 누르면 펼쳐집니다.</sub>
 
 <details>
 <summary><b>자료구조</b> &nbsp;<sub>주제 3 · 글 7</sub></summary>
@@ -88,10 +88,12 @@
 </details>
 
 <details>
-<summary><b>트러블슈팅</b> &nbsp;<sub>주제 1 · 글 1</sub></summary>
+<summary><b>트러블슈팅</b> &nbsp;<sub>주제 2 · 글 2</sub></summary>
 
 - **[Java](06.트러블슈팅/Java/)** <sub>1편</sub>
   - [JDK 21 전환 후 JAX-WS 구현체가 없어 vCenter(SOAP) 연결이 실패할 때](06.트러블슈팅/Java/JDK%2021%20전환%20후%20JAX-WS%20구현체가%20없어%20vCenter%28SOAP%29%20연결이%20실패할%20때/)
+- **[Spring](06.트러블슈팅/Spring/)** <sub>1편</sub>
+  - [타임리프 버전을 올린 뒤 th:inline='text' 안의 @빈 호출이 실패할 때](06.트러블슈팅/Spring/타임리프%20버전을%20올린%20뒤%20th%20-inline='text'%20안의%20@빈%20호출이%20실패할%20때/)
 
 </details>
 
