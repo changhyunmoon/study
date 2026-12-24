@@ -1,4 +1,4 @@
-# Java 직렬화 · 역직렬화 동작 원리: JDK 소스로 따라가기
+# [Java 직렬화] 직렬화 · 역직렬화 동작 원리: JDK 소스로 따라가기
 
 ## 1. 언제 직렬화 · 역직렬화가 동작하나
 
@@ -134,7 +134,7 @@ private void writeObject0(Object obj, boolean unshared) throws IOException {
 ```
 
 - <b>①</b> `handles`는 "이 스트림에 이미 쓴 객체 → 번호" 표다. 같은 객체를 다시 만나면 내용 대신 `TC_REFERENCE`와 번호만 쓴다. 그래서 A→B→A 같은 순환 참조도 무한 루프 없이 끝난다. 두 필드가 같은 객체를 가리키던 관계도 복원 후에 그대로 유지된다.
-- <b>②</b> `writeReplace()`가 있으면 원래 객체 대신 그 반환값을 직렬화한다. [Java 직렬화: Serializable · serialVersionUID · 직렬화 프록시 패턴](https://app.notion.com/p/439c64b6af2781b59301df533035250c)에서 다룬 직렬화 프록시 패턴이 이 지점을 이용한다.
+- <b>②</b> `writeReplace()`가 있으면 원래 객체 대신 그 반환값을 직렬화한다. [[Java 직렬화] Serializable · serialVersionUID · 직렬화 프록시 패턴](https://app.notion.com/p/439c64b6af2781b59301df533035250c)에서 다룬 직렬화 프록시 패턴이 이 지점을 이용한다.
 - <b>③</b> <b>Serializable 검사는 여기서 단 한 번, </b><b>`instanceof`</b><b>로만 한다.</b> String · 배열 · enum은 Serializable 검사 전에 따로 처리된다. 어디에도 해당하지 않으면 `NotSerializableException`이 난다. 이 검사는 컴파일 때가 아니라 <b>실행 중 실제 객체를 쓸 때</b> 일어난다.
 
 ### 3-3. ObjectStreamClass: 클래스 분석
@@ -539,7 +539,7 @@ private void defaultReadFields(Object obj, ObjectStreamClass desc) throws IOExce
 
 - `transient` 필드는 선언할 때 준 초기값이 아니라 0 / null이 된다. 다시 채워야 하면 `readObject` 안에서 `defaultReadObject()` 다음에 직접 초기화한다.
 - 생성자에서 하던 검증(null 체크, 범위 체크)이 실행되지 않는다. 바이트를 조작하면 생성자로는 만들 수 없는 잘못된 상태의 객체가 생길 수 있다.
-- 불변식이 중요한 클래스는 `readObject`에서 다시 검증하거나 직렬화 프록시 패턴([Java 직렬화: Serializable · serialVersionUID · 직렬화 프록시 패턴](https://app.notion.com/p/439c64b6af2781b59301df533035250c))을 쓴다.
+- 불변식이 중요한 클래스는 `readObject`에서 다시 검증하거나 직렬화 프록시 패턴([[Java 직렬화] Serializable · serialVersionUID · 직렬화 프록시 패턴](https://app.notion.com/p/439c64b6af2781b59301df533035250c))을 쓴다.
 
 ### 5-3. getter · setter를 거치지 않는다
 
@@ -552,7 +552,7 @@ private void defaultReadFields(Object obj, ObjectStreamClass desc) throws IOExce
 근거: `initNonProxy`의 UID 비교
 
 - 선언하지 않으면 클래스 구조로 자동 계산된다. 메서드 하나 · 필드 하나만 바뀌어도 배포 후 예전 데이터(세션 파일, 캐시)를 읽을 때 `InvalidClassException`이 난다.
-- 자동 계산 방식과 선언 규칙은 [Java 직렬화: Serializable · serialVersionUID · 직렬화 프록시 패턴](https://app.notion.com/p/439c64b6af2781b59301df533035250c)에 정리했다.
+- 자동 계산 방식과 선언 규칙은 [[Java 직렬화] Serializable · serialVersionUID · 직렬화 프록시 패턴](https://app.notion.com/p/439c64b6af2781b59301df533035250c)에 정리했다.
 
 ### 5-5. 필드 타입은 바꾸지 말고, 추가 · 삭제만 한다
 
@@ -627,6 +627,6 @@ oos.writeObject(person);      // 같은 객체 → 참조 번호만 기록. 읽�
 
 ---
 
-이전 글: [Java 직렬화: Serializable · serialVersionUID · 직렬화 프록시 패턴](../Java%20직렬화%20-%20Serializable%20·%20serialVersionUID%20·%20직렬화%20프록시%20패턴/)
+이전 글: [[Java 직렬화] Serializable · serialVersionUID · 직렬화 프록시 패턴](../[Java%20직렬화]%20Serializable%20·%20serialVersionUID%20·%20직렬화%20프록시%20패턴/)
 
 <!-- series:end -->
