@@ -5,7 +5,7 @@
 ## 목차
 
 <!-- tree:start -->
-> 글 **50**편 · 주제 **14**개 &nbsp;·&nbsp; <sub>대분류를 누르면 펼쳐집니다.</sub>
+> 글 **49**편 · 주제 **14**개 &nbsp;·&nbsp; <sub>대분류를 누르면 펼쳐집니다.</sub>
 
 <details>
 <summary><b>자료구조</b> &nbsp;<sub>주제 3 · 글 6</sub></summary>
@@ -47,11 +47,10 @@
 </details>
 
 <details>
-<summary><b>Database</b> &nbsp;<sub>주제 3 · 글 15</sub></summary>
+<summary><b>Database</b> &nbsp;<sub>주제 3 · 글 14</sub></summary>
 
-- **[SQL](04.Database/SQL/)** <sub>2편</sub>
-  - [View(뷰)의 개념과 장단점, PostgreSQL에서 뷰가 참조하는 컬럼 바꾸기](04.Database/SQL/View%28뷰%29의%20개념과%20장단점,%20PostgreSQL에서%20뷰가%20참조하는%20컬럼%20바꾸기/)
-  - [CTE(WITH 절)와 재귀 CTE, View와의 차이](04.Database/SQL/CTE%28WITH%20절%29와%20재귀%20CTE,%20View와의%20차이/)
+- **[SQL](04.Database/SQL/)** <sub>1편</sub>
+  - [View와 CTE(WITH 절): 개념과 차이, 재귀 CTE, 뷰가 참조하는 컬럼 바꾸기](04.Database/SQL/View와%20CTE%28WITH%20절%29%20-%20개념과%20차이,%20재귀%20CTE,%20뷰가%20참조하는%20컬럼%20바꾸기/)
 - **[데이터베이스 아키텍처 노트](04.Database/데이터베이스%20아키텍처%20노트/)** <sub>1편</sub>
   1. [파티셔닝: 파티션 프루닝과 수평·수직·기능 파티셔닝](04.Database/데이터베이스%20아키텍처%20노트/01.%20파티셔닝%20-%20파티션%20프루닝과%20수평·수직·기능%20파티셔닝/)
 - **[오라클 SQL 튜닝 노트](04.Database/오라클%20SQL%20튜닝%20노트/)** <sub>12편</sub>

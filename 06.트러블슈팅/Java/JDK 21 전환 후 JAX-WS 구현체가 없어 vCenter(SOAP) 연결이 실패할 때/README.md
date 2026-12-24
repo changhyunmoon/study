@@ -74,7 +74,7 @@ artifact 이름이 `jakarta.*`여도 <b>2.3.x는 안의 패키지가 아직 </b>
 
 같은 작업에서 알람 이름 컬럼(`vcenteralarm.vcenteralarmname`)의 길이도 `varchar(100)`에서 `varchar(255)`로 늘렸다.<br>
 이 컬럼은 `v_alarm` 뷰가 쓰고 있어서 PostgreSQL에서 바로 바꿀 수 없었다.<br>
-뷰 삭제 → 컬럼 변경 → 뷰 재생성 순서로 적용했고, 자세한 이유와 절차는 [View(뷰)의 개념과 장단점, PostgreSQL에서 뷰가 참조하는 컬럼 바꾸기](https://app.notion.com/p/43dc64b6af2781e3bfaef3f1307c12de)에 정리했다.
+뷰 삭제 → 컬럼 변경 → 뷰 재생성 순서로 적용했고, 자세한 이유와 절차는 [View와 CTE(WITH 절): 개념과 차이, 재귀 CTE, 뷰가 참조하는 컬럼 바꾸기](https://app.notion.com/p/433c64b6af2781b28c43deb36c13882c)에 정리했다.
 
 ## 정리
 
