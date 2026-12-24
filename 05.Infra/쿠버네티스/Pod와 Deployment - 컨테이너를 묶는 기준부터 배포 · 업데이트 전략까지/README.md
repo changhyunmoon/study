@@ -39,7 +39,7 @@ Pod는 컨테이너들을 같은 노드에 함께 배치하고, 일부 자원을
 
 Pod끼리는 클러스터 전체에 걸친 하나의 플랫한 네트워크에 있다.<br>
 모든 Pod는 다른 Pod의 IP로 바로 접근할 수 있고, 그 사이에 NAT가 없다.<br>
-이 네트워크가 실제로 어떻게 만들어지는지는 [쿠버네티스 네트워크: Namespace · CNI · Flannel · Service로 패킷 따라가기](https://app.notion.com/p/42cc64b6af2781b7a4b5f5b61d63e8ca)에 정리했다.
+이 네트워크가 실제로 어떻게 만들어지는지는 [[쿠버네티스 네트워크] Namespace · CNI · Flannel · Service로 패킷 따라가기](https://app.notion.com/p/42cc64b6af2781b7a4b5f5b61d63e8ca)에 정리했다.
 
 ## Pod에 무엇을 넣을까
 

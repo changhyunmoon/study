@@ -1,4 +1,4 @@
-# 쿠버네티스 네트워크: Namespace · CNI · Flannel · Service로 패킷 따라가기
+# [쿠버네티스 네트워크] Namespace · CNI · Flannel · Service로 패킷 따라가기
 
 ## 패킷 하나를 따라가 보는 이유
 
@@ -480,6 +480,6 @@ NetworkPolicy는 쿠버네티스 API일 뿐이고, 실제로 패킷을 막는 �
 
 ---
 
-다음 글: [Service 타입 네 가지: ClusterIP · NodePort · LoadBalancer · ExternalName 실습](../Service%20타입%20네%20가지%20-%20ClusterIP%20·%20NodePort%20·%20LoadBalancer%20·%20ExternalName%20실습/)
+다음 글: [[쿠버네티스 네트워크] Service 타입 네 가지: ClusterIP · NodePort · LoadBalancer · ExternalName 실습](../[쿠버네티스%20네트워크]%20Service%20타입%20네%20가지%20-%20ClusterIP%20·%20NodePort%20·%20LoadBalancer%20·%20ExternalName%20실습/)
 
 <!-- series:end -->

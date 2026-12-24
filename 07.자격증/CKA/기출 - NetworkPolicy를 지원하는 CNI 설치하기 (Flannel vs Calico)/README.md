@@ -23,7 +23,7 @@ NetworkPolicy 적용
 
 ## 무엇을 고를까: NetworkPolicy가 갈림길이다
 
-CNI는 Pod에 인터페이스와 IP를 붙이고 노드 사이 통신을 만들어 주는 플러그인이다. 동작 원리는 [쿠버네티스 네트워크: Namespace · CNI · Flannel · Service로 패킷 따라가기](../../../05.Infra/쿠버네티스/쿠버네티스%20네트워크%20깊게%20파기/쿠버네티스%20네트워크%20-%20Namespace%20·%20CNI%20·%20Flannel%20·%20Service로%20패킷%20따라가기/)에 정리했다. CNI가 없으면 노드가 `NotReady`로 남고 Pod는 `ContainerCreating`에서 멈춘다.
+CNI는 Pod에 인터페이스와 IP를 붙이고 노드 사이 통신을 만들어 주는 플러그인이다. 동작 원리는 [[쿠버네티스 네트워크] Namespace · CNI · Flannel · Service로 패킷 따라가기](../../../05.Infra/쿠버네티스/[시리즈]%20쿠버네티스%20네트워크%20깊게%20파기/[쿠버네티스%20네트워크]%20Namespace%20·%20CNI%20·%20Flannel%20·%20Service로%20패킷%20따라가기/)에 정리했다. CNI가 없으면 노드가 `NotReady`로 남고 Pod는 `ContainerCreating`에서 멈춘다.
 
 두 옵션 모두 "Pod 간 통신"은 만족한다. 갈리는 조건은 <b>NetworkPolicy 적용</b>이다. NetworkPolicy는 쿠버네티스 API일 뿐이고, 실제로 패킷을 막는 일은 CNI 솔루션이 한다. <b>Flannel은 NetworkPolicy를 구현하지 않는다</b>. Flannel 환경에서도 NetworkPolicy 오브젝트는 오류 없이 만들어지지만 아무 트래픽도 막지 못한다. 그래서 답은 <b>Calico</b>다.
 

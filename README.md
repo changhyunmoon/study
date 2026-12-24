@@ -75,9 +75,9 @@
 - **[쿠버네티스](05.Infra/쿠버네티스/)** <sub>5편</sub>
   - [쿠버네티스 오브젝트와 매니페스트 기본 구조](05.Infra/쿠버네티스/쿠버네티스%20오브젝트와%20매니페스트%20기본%20구조/)
   - [Pod와 Deployment: 컨테이너를 묶는 기준부터 배포 · 업데이트 전략까지](05.Infra/쿠버네티스/Pod와%20Deployment%20-%20컨테이너를%20묶는%20기준부터%20배포%20·%20업데이트%20전략까지/)
-  - **[쿠버네티스 네트워크 깊게 파기](05.Infra/쿠버네티스/쿠버네티스%20네트워크%20깊게%20파기/)** <sub>2편</sub>
-    1. [쿠버네티스 네트워크: Namespace · CNI · Flannel · Service로 패킷 따라가기](05.Infra/쿠버네티스/쿠버네티스%20네트워크%20깊게%20파기/쿠버네티스%20네트워크%20-%20Namespace%20·%20CNI%20·%20Flannel%20·%20Service로%20패킷%20따라가기/)
-    2. [Service 타입 네 가지: ClusterIP · NodePort · LoadBalancer · ExternalName 실습](05.Infra/쿠버네티스/쿠버네티스%20네트워크%20깊게%20파기/Service%20타입%20네%20가지%20-%20ClusterIP%20·%20NodePort%20·%20LoadBalancer%20·%20ExternalName%20실습/)
+  - **[[시리즈] 쿠버네티스 네트워크 깊게 파기](05.Infra/쿠버네티스/[시리즈]%20쿠버네티스%20네트워크%20깊게%20파기/)** <sub>2편</sub>
+    1. [[쿠버네티스 네트워크] Namespace · CNI · Flannel · Service로 패킷 따라가기](05.Infra/쿠버네티스/[시리즈]%20쿠버네티스%20네트워크%20깊게%20파기/[쿠버네티스%20네트워크]%20Namespace%20·%20CNI%20·%20Flannel%20·%20Service로%20패킷%20따라가기/)
+    2. [[쿠버네티스 네트워크] Service 타입 네 가지: ClusterIP · NodePort · LoadBalancer · ExternalName 실습](05.Infra/쿠버네티스/[시리즈]%20쿠버네티스%20네트워크%20깊게%20파기/[쿠버네티스%20네트워크]%20Service%20타입%20네%20가지%20-%20ClusterIP%20·%20NodePort%20·%20LoadBalancer%20·%20ExternalName%20실습/)
   - [PV · PVC · StorageClass와 볼륨 프로비저닝 흐름](05.Infra/쿠버네티스/PV%20·%20PVC%20·%20StorageClass와%20볼륨%20프로비저닝%20흐름/)
 - **[OpenShift](05.Infra/OpenShift/)** <sub>1편</sub>
   - [OpenShift란: 쿠버네티스와의 차이와 플랫폼 아키텍처](05.Infra/OpenShift/OpenShift란%20-%20쿠버네티스와의%20차이와%20플랫폼%20아키텍처/)

@@ -1,4 +1,4 @@
-# Service 타입 네 가지: ClusterIP · NodePort · LoadBalancer · ExternalName 실습
+# [쿠버네티스 네트워크] Service 타입 네 가지: ClusterIP · NodePort · LoadBalancer · ExternalName 실습
 
 ## Service가 필요한 이유
 
@@ -394,6 +394,6 @@ flowchart TD
 
 ---
 
-이전 글: [쿠버네티스 네트워크: Namespace · CNI · Flannel · Service로 패킷 따라가기](../쿠버네티스%20네트워크%20-%20Namespace%20·%20CNI%20·%20Flannel%20·%20Service로%20패킷%20따라가기/)
+이전 글: [[쿠버네티스 네트워크] Namespace · CNI · Flannel · Service로 패킷 따라가기](../[쿠버네티스%20네트워크]%20Namespace%20·%20CNI%20·%20Flannel%20·%20Service로%20패킷%20따라가기/)
 
 <!-- series:end -->
