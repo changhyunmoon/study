@@ -1,4 +1,4 @@
-# HandlerMapping · HandlerInterceptor · HandlerAdapter: 컨트롤러를 찾고 실행하는 과정
+# [DispatcherServlet] HandlerMapping · HandlerInterceptor · HandlerAdapter: 컨트롤러를 찾고 실행하는 과정
 
 ## DispatcherServlet은 순서만 지휘한다
 
@@ -212,6 +212,6 @@ DispatcherServlet.doDispatch()
 
 ---
 
-이전 글: [DispatcherServlet의 상속 구조와 요청 처리 흐름](../DispatcherServlet의%20상속%20구조와%20요청%20처리%20흐름/)
+이전 글: [[DispatcherServlet] 상속 구조와 요청 처리 흐름](../[DispatcherServlet]%20상속%20구조와%20요청%20처리%20흐름/)
 
 <!-- series:end -->

@@ -1,4 +1,4 @@
-# DispatcherServlet의 상속 구조와 요청 처리 흐름
+# [DispatcherServlet] 상속 구조와 요청 처리 흐름
 
 ## 상속 구조를 봐야 하는 이유
 
@@ -498,6 +498,6 @@ forward는 같은 스레드에서 `DispatcherServlet`을 한 번 더 거치므�
 
 ---
 
-다음 글: [HandlerMapping · HandlerInterceptor · HandlerAdapter: 컨트롤러를 찾고 실행하는 과정](../HandlerMapping%20·%20HandlerInterceptor%20·%20HandlerAdapter%20-%20컨트롤러를%20찾고%20실행하는%20과정/)
+다음 글: [[DispatcherServlet] HandlerMapping · HandlerInterceptor · HandlerAdapter: 컨트롤러를 찾고 실행하는 과정](../[DispatcherServlet]%20HandlerMapping%20·%20HandlerInterceptor%20·%20HandlerAdapter%20-%20컨트롤러를%20찾고%20실행하는%20과정/)
 
 <!-- series:end -->
