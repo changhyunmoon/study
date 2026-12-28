@@ -1,0 +1,14 @@
+# 🌱 기본 개념
+
+> Spring Framework · Spring Boot의 핵심 기능, 웹 · HTTP 클라이언트, 데이터 접근(JPA · QueryDSL), 설정과 운영
+
+---
+
+## 글
+
+- [javax.servlet과 jakarta.servlet: Servlet API 패키지 전환과 버전 호환성](javax.servlet과%20jakarta.servlet%20-%20Servlet%20API%20패키지%20전환과%20버전%20호환성/)
+- [타임리프 기본 문법: th:text · th:utext · th:attr와 인라인 출력](타임리프%20기본%20문법%20-%20th%20-text%20·%20th%20-utext%20·%20th%20-attr와%20인라인%20출력/)
+- [RestTemplate과 WebClient](RestTemplate과%20WebClient/)
+- [Spring Profile로 환경별 설정 나누기](Spring%20Profile로%20환경별%20설정%20나누기/)
+- [Spring Assert로 값 검증하기: 메서드 종류와 if 문과의 성능 비교](Spring%20Assert로%20값%20검증하기%20-%20메서드%20종류와%20if%20문과의%20성능%20비교/)
+- [QueryDSL Projection: 조회 결과를 DTO로 받는 fields와 bean 방식](QueryDSL%20Projection%20-%20조회%20결과를%20DTO로%20받는%20fields와%20bean%20방식/)
