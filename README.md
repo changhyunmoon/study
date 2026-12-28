@@ -5,7 +5,7 @@
 ## 목차
 
 <!-- tree:start -->
-> 글 **47**편 &nbsp;·&nbsp; <sub>대분류를 누르면 펼쳐집니다.</sub>
+> 글 **48**편 &nbsp;·&nbsp; <sub>대분류를 누르면 펼쳐집니다.</sub>
 
 <details>
 <summary><b>Spring</b> &nbsp;<sub>글 8</sub></summary>
@@ -88,11 +88,12 @@
 </details>
 
 <details>
-<summary><b>기타</b> &nbsp;<sub>글 11</sub></summary>
+<summary><b>기타</b> &nbsp;<sub>글 12</sub></summary>
 
-- **[Java](07.기타/Java/)** <sub>5편</sub>
+- **[Java](07.기타/Java/)** <sub>6편</sub>
   - [Enum 활용과 EnumSet · EnumMap 내부 구조](07.기타/Java/Enum%20활용과%20EnumSet%20·%20EnumMap%20내부%20구조/)
   - [try-with-resources와 AutoCloseable · Closeable](07.기타/Java/try-with-resources와%20AutoCloseable%20·%20Closeable/)
+  - [Java 21의 새로운 기능: 가상 스레드 · 순차 컬렉션 · 레코드 패턴 · switch 패턴 매칭 · 세대별 ZGC](07.기타/Java/Java%2021의%20새로운%20기능%20-%20가상%20스레드%20·%20순차%20컬렉션%20·%20레코드%20패턴%20·%20switch%20패턴%20매칭%20·%20세대별%20ZGC/)
   - **[[시리즈] Java 직렬화 깊게 파기](07.기타/Java/[시리즈]%20Java%20직렬화%20깊게%20파기/)** <sub>2편</sub>
     1. [[Java 직렬화] Serializable · serialVersionUID · 직렬화 프록시 패턴](07.기타/Java/[시리즈]%20Java%20직렬화%20깊게%20파기/[Java%20직렬화]%20Serializable%20·%20serialVersionUID%20·%20직렬화%20프록시%20패턴/)
     2. [[Java 직렬화] 직렬화 · 역직렬화 동작 원리: JDK 소스로 따라가기](07.기타/Java/[시리즈]%20Java%20직렬화%20깊게%20파기/[Java%20직렬화]%20직렬화%20·%20역직렬화%20동작%20원리%20-%20JDK%20소스로%20따라가기/)
