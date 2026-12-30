@@ -5,7 +5,7 @@
 ## 목차
 
 <!-- tree:start -->
-> 글 **48**편 &nbsp;·&nbsp; <sub>대분류를 누르면 펼쳐집니다.</sub>
+> 글 **49**편 &nbsp;·&nbsp; <sub>대분류를 누르면 펼쳐집니다.</sub>
 
 <details>
 <summary><b>Spring</b> &nbsp;<sub>글 8</sub></summary>
@@ -84,6 +84,13 @@
   - [JDK 21 전환 후 JAX-WS 구현체가 없어 vCenter(SOAP) 연결이 실패할 때](05.문제%20해결/Java/JDK%2021%20전환%20후%20JAX-WS%20구현체가%20없어%20vCenter%28SOAP%29%20연결이%20실패할%20때/)
 - **[Spring](05.문제%20해결/Spring/)** <sub>1편</sub>
   - [타임리프 버전을 올린 뒤 th:inline='text' 안의 @빈 호출이 실패할 때](05.문제%20해결/Spring/타임리프%20버전을%20올린%20뒤%20th%20-inline='text'%20안의%20@빈%20호출이%20실패할%20때/)
+
+</details>
+
+<details>
+<summary><b>업무 기록</b> &nbsp;<sub>글 1</sub></summary>
+
+- [Java 21 버전업: Spring Boot 2.7에서 3.5까지 함께 올리며 확인한 것들](06.업무%20기록/Java%2021%20버전업%20-%20Spring%20Boot%202.7에서%203.5까지%20함께%20올리며%20확인한%20것들/)
 
 </details>
 
